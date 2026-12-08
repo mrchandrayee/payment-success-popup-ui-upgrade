@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium payment success popup UI, built with HTML CSS and JavaScript.">
+<title>Payment Success Popup UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>PAYMENT SUCCESS POPUP<br>UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="showcase">
+    <article class="example">
+      <h2>BASIC POPUP UI</h2>
+      <div class="basic-card success-card">
+        <div class="success-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.4 4.2L19 7"/></svg></div>
+        <h3>Payment Successful!</h3>
+        <p>Your payment has been completed.</p>
+        <button class="done-btn" data-action="done">Done</button>
+      </div>
+    </article>
+
+    <article class="example">
+      <h2>PREMIUM POPUP UI</h2>
+      <div class="premium-card success-card">
+        <div class="success-icon premium-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.4 4.2L19 7"/></svg></div>
+        <h3>Payment Successful!</h3>
+        <div class="amount">$249</div>
+        <p class="completed">Payment Completed</p>
+        <div class="payment-details">
+          <div class="detail">
+            <span class="detail-icon">▤</span>
+            <span><small>Paid to</small><strong>Design Services</strong></span>
+          </div>
+          <div class="detail">
+            <span class="detail-icon">▦</span>
+            <span><small>Date &amp; Time</small><strong>25 Nov 2026 · 9:15 PM</strong></span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="done-btn" data-action="done">Done</button>
+          <button class="receipt-btn" data-action="receipt">View Receipt</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="code-panels" aria-label="Code examples">
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>HTML</b></header>
+      <pre><code>&lt;div class="success-card"&gt;
+  &lt;div class="success-icon"&gt;
+    &lt;svg viewBox="0 0 24 24"&gt;
+      &lt;path d="m5 12.5 4.4 4.2L19 7"/&gt;
+    &lt;/svg&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Payment Successful!&lt;/h3&gt;
+  &lt;p&gt;Your payment has been completed.&lt;/p&gt;
+  &lt;button class="done-btn"&gt;Done&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    </article>
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>CSS</b></header>
+      <pre><code>.success-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 12px 35px #172b2414;
+}
+.success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #15945e;
+  display: grid;
+  place-items: center;
+}</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION 🚀</footer>
+</main>
+
+<div class="modal-backdrop" id="receipt-modal" hidden>
+  <section class="receipt-dialog" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+    <button class="close-modal" type="button" aria-label="Close receipt">×</button>
+    <div class="success-icon small-icon"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.4 4.2L19 7"/></svg></div>
+    <h2 id="receipt-title">Payment Receipt</h2>
+    <p class="receipt-status">Payment Successful</p>
+    <div class="receipt-line"><span>Amount paid</span><strong>$249.00</strong></div>
+    <div class="receipt-line"><span>Paid to</span><strong>Design Services</strong></div>
+    <div class="receipt-line"><span>Date &amp; Time</span><strong>25 Nov 2026 · 9:15 PM</strong></div>
+    <div class="receipt-line"><span>Status</span><strong class="paid">Completed</strong></div>
+    <button class="done-btn close-receipt">Done</button>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body></html>
